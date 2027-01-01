@@ -1,0 +1,6 @@
+name = "kinshasa"
+description = "Un petit framework web : des routes, des modèles, des gabarits et un panneau d'administration"
+git = "https://github.com/Mudiambat13/kinshasa"
+
+[versions]
+"0.1.0" = { tag = "v0.1.0", commit = "f09204bd95630df1d2282b3cc1f62f62e670e131" }
