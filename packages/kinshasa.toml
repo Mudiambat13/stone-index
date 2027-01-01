@@ -4,3 +4,4 @@ git = "https://github.com/Mudiambat13/kinshasa"
 
 [versions]
 "0.1.0" = { tag = "v0.1.0", commit = "f09204bd95630df1d2282b3cc1f62f62e670e131" }
+"0.2.0" = { tag = "v0.2.0", commit = "b7a1454d3c2d408a74dea8f46b19e4d285424204" }
