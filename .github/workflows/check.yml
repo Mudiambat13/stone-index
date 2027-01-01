@@ -1,0 +1,27 @@
+# Is every package where the index says, and is it what the index says?
+# Packages are downloaded and read; none of their code runs.
+name: Check
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    name: Packages
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Install Stone
+        run: |
+          curl -fsSL https://github.com/Mudiambat13/brique/releases/latest/download/install.sh | sh
+          echo "$HOME/.brique/bin" >> "$GITHUB_PATH"
+      - name: Check the index
+        run: stone check-index .
