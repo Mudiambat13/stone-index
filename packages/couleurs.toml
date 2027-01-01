@@ -1,0 +1,6 @@
+name = "couleurs"
+description = "Des couleurs pour les textes du terminal"
+git = "https://github.com/Mudiambat13/couleurs"
+
+[versions]
+"1.0.0" = { tag = "v1.0.0", commit = "c7e07dab5dd76480ad04be29b08c8ec9cb675618" }
