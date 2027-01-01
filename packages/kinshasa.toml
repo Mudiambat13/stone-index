@@ -1,5 +1,5 @@
 name = "kinshasa"
-description = "Un petit framework web : des routes, des modèles, des gabarits et un panneau d'administration"
+description = "Le framework web de BRIQUE : des routes, des modèles, des gabarits et un panneau d'administration"
 git = "https://github.com/Mudiambat13/kinshasa"
 
 [versions]
