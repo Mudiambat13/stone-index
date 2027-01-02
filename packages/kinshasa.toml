@@ -8,3 +8,4 @@ git = "https://github.com/Mudiambat13/kinshasa"
 "0.3.0" = { tag = "v0.3.0", commit = "c8f1739592bbc6f2f2f1f6b74bc59fda4ed80748" }
 "0.4.0" = { tag = "v0.4.0", commit = "228f373d78515563ef3bea70f810d11beb4e6198" }
 "0.4.1" = { tag = "v0.4.1", commit = "d7437bb103701a639fe36b09e9f4f14d02b47564" }
+"0.5.0" = { tag = "v0.5.0", commit = "1a89df9a055995b8206dc2769701f320f169701d" }
