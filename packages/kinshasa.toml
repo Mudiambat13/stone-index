@@ -10,3 +10,4 @@ git = "https://github.com/Mudiambat13/kinshasa"
 "0.4.1" = { tag = "v0.4.1", commit = "d7437bb103701a639fe36b09e9f4f14d02b47564" }
 "0.5.0" = { tag = "v0.5.0", commit = "1a89df9a055995b8206dc2769701f320f169701d" }
 "0.6.0" = { tag = "v0.6.0", commit = "6b7845b130488379c407170dc88e1d000fc08f17" }
+"0.7.0" = { tag = "v0.7.0", commit = "d9abd66e41d42730bc4fe9e69cfafbcc46d3e5f9" }
